@@ -1,7 +1,7 @@
 /*
  * Book.java
  * Will Store the ISBN and Name of a book.
- * @Author: Blanca Polo
+ * Starter code provided by Professor Blanca Polo, modified by Tylor Nadamoto-Beller
 */
 
 public class Book {
@@ -129,87 +129,8 @@ public class Book {
       return this.price;
    }
    
-}  //closes class
+}  
 
-
-
-
-
-
-
- 
- 
- 
-
- /*
- * Book.java
- * Will Store the ISBN and Name of a book.
- * @Author: Blanca Polo
-*/
-
-/*
-
-public class Book  implements Comparable{
-   private int isbn=0;
-   private String title="";
-   
-   public Book(int isbn, String title)throws Exception{
-        this.setIsbn(isbn);
-        this.setTitle(title);
-
-      }
-   
-   //override abstract method compareTo(Object) in Comparable   
-   public int compareTo(Object o){
-     Book otherBook = (Book)o; //typecasting
-     //Object calling the method is less than the parameter
-     if(this.getISBN( ) < otherBook.getISBN( )) return -1;
-     //Object calling the method is greater than the parameter
-     if(this.getISBN( ) > otherBook.getISBN( )) return 1;
-     //Object calling the method is equal to the parameter
-     return 0;
-   } 
-     
-
-   public String getTitle(){
-      return this.title;
-      }
-
-   public int getISBN(){
-      return this.isbn;
-      }
-      
-   public void setTitle(String newTitle)throws Exception{
-      if(newTitle.trim( ).length( )>4){
-         this.title=newTitle;
-         }
-      else{
-         BookException be = new BookException( );
-         be.setMessage("Book title is too short\n");
-         throw be;
-          }
-    }
-      
-      
-      
-   public void setIsbn(int newIsbn)throws Exception{
-      if(newIsbn>100 && newIsbn <1000){
-         this.isbn=newIsbn;
-         }
-      else{
-         BookException be = new BookException( );
-         be.setMessage("ISBN is not in range 100-1000\n");
-         throw be;        
-      }
-   }
-   
-   public String toString( ){
-     String s = "";
-     s = "Title: " + this.title;
-     s = s+ "\nISBN: "+ this.isbn +"\n";
-     return s;
-   }  
-   
    
  }  //closes class  
  
