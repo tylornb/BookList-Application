@@ -1,4 +1,6 @@
 /**
+*Author: Blanca Polo
+*Summer 2025
 *BookException.Java
 *Custom exception class for handling book related validation errors
 */
